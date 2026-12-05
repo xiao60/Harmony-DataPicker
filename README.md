@@ -90,4 +90,12 @@ TextPicker / 12 宫格  ──选中──►  @Local selectedIndex
 ```
 
 父页面只需声明两个 `@Provider`，即可在提交时直接读取 `birthYear`、`birthMonth`。
+## 五、运行截图
+<img width="1265" height="1587" alt="a89325e05e7770a2cdcd4bc261210380" src="https://github.com/user-attachments/assets/33fca8c7-6bc9-46b9-9405-f494351c8ade" />
+<img width="1245" height="1685" alt="678ac4896c28333f40c4896566b76326" src="https://github.com/user-attachments/assets/2383760f-3f7a-4932-98ad-961d37c27682" />
 
+
+
+```
+
+```
