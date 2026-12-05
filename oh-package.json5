@@ -1,0 +1,9 @@
+{
+  "name": "birthdate-picker",
+  "version": "1.0.0",
+  "description": "出生年份 / 月份选择器（ArkTS 状态管理 V2），可独立引用的 HAR 模块",
+  "main": "Index.ets",
+  "author": "xiaowei",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

@@ -1,0 +1,15 @@
+{
+  "string": [
+    { "name": "bdp_confirm", "value": "确认" },
+    { "name": "bdp_cancel", "value": "取消" },
+    { "name": "bdp_year_picker_title", "value": "选择出生年份" },
+    { "name": "bdp_month_picker_title", "value": "选择出生月份" },
+    { "name": "bdp_signup_year_format", "value": "年年年年" },
+    { "name": "bdp_signup_month_format", "value": "月月" },
+    { "name": "bdp_profile_year_placeholder", "value": "年年年年" },
+    { "name": "bdp_profile_month_placeholder", "value": "月月" },
+    { "name": "bdp_profile_year_dialog_title", "value": "选择出生年份" },
+    { "name": "bdp_profile_month_dialog_title", "value": "选择出生月份" },
+    { "name": "bdp_month_suffix", "value": "月" }
+  ]
+}
